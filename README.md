@@ -44,42 +44,46 @@ Alireza Arzehgar
 
 
 # Job Description
-## Software Engineer (Golang) | Carpooling
+# Digikala Senior Software Engineer
 
-### Our Journey So Far
+Digikala's software engineers develop the next-generation technologies that change how millions of users connect, explore, and interact in e-commerce.
 
-At Snapp, we’re redefining how cities move. Our ride-hailing and mobility platform connects millions of riders and drivers every day, delivering safe, reliable, and efficient transport solutions. Powered by real-time data and robust infrastructure, we make urban travel faster, simpler, and more sustainable.
+We're looking for engineers who bring fresh ideas from all areas, large-scale system design, networking and data storage, security, artificial intelligence and mobile; the list goes on and is growing every day. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward. 
 
-We operate with the mindset of a global tech leader and the agility of a startup, building services that scale across markets while staying responsive to local needs.
+A Software Engineer is a skilled and experienced professional responsible fordesigning, developing, and maintainingsoftware applications and systems. This role involves collaborating with cross-functional teams to deliver high-quality software solutions, taking a leadership role in technical decision-making, and mentoring junior engineers. The Software Engineer plays a crucial role in the development lifecycle, contributing to the architecture, codebase, and ensuring the scalability and performance of software products.
 
-#### Your Impact
+### Responsibilities
+ - Write and test product or system development code
+ - Participate in, or lead design reviews with peers and stakeholders to decide amongst available technologies.
+ - Contribute to existing documentation or educational content and adapt content based on product/program updates and user feedback.
+ - Triage product or system issues and debug/track/resolve by analyzing the sources of issues and the impact on hardware, network, or service operations and quality.
+ - Review code developed by other developers and provide feedback to ensure best practices (e.g., style guidelines, checking code in, accuracy, testability, and efficiency).
+ - Collaborate with cross-functional teams, including QA engineers, product managers, and operations, to ensure successful product development and deployment.
 
-Snapp’s Carpooling team builds large-scale, real-time systems that power millions of rides every day. We focus on connecting passengers seamlessly while reducing traffic congestion and environmental impact. In this role, you’ll develop core business logic and scalable services, working closely with cross-functional teams to deliver reliable, high-impact mobility solutions.
+### Job requirements
 
-**What You’ll Drive Forward**
-- Architect, design, and deploy high-performance, scalable backend services for our platform. 
-- Implement clean, maintainable, and scalable code. 
-- Drive best practices for code quality, architectural consistency, and test coverage across the team's codebase. 
-- Help maintain effective coding practices, including unit and integration tests, code reviews, and pair programming. Test the code thoroughly before handing it over. 
-- Work with advanced infrastructure technologies to ensure optimal performance and reliability. 
-- Take full responsibility for the reliability and performance of services, including profound involvement in monitoring, alerting, capacity planning, incident response, and enhancing infrastructure. 
-- Take ownership of assigned tasks and deliverables, prioritize tasks effectively, and manage time efficiently. 
-- Work closely with product managers and other engineers to translate high-level requirements into robust technical specifications. 
-- Collaborate actively during design and architectural discussions. 
-- Communicate effectively with a positive and confident attitude, fostering collaboration and teamwork. 
-- Actively participate in meetings and maintain communication with other team members. 
-- Critically review code, provide constructive feedback, and proactively contribute to the technical roadmap, system design, and long-term architectural health of the platform 
+#### Minimum qualifications:
 
-**What Powers Your Drive**
-- At least 3 years of industry experience in software engineering, with a proven ability to design, implement, and maintain robust, scalable, and well-structured distributed systems.
-- Strong proficiency in at least one modern, high-performance backend language (e.g., Golang, Java, Python, C#, C/C++).
-- Hands-on experience with deploying, monitoring, logging, and operating production cloud infrastructure (e.g., Kubernetes and Docker), including maintaining high-availability services.
-- Solid understanding of relational and NoSQL databases, with expertise in effective data modeling and experience optimizing complex queries.
-- Strong analytical and debugging skills, with the ability to diagnose and resolve complex performance and reliability issues in distributed systems.
-- Excellent communication skills, capable of clearly explaining complex technical concepts to both technical and non-technical audiences, with a collaborative mindset.
+ - Bachelor’s degree or equivalent practical experience.
 
-**Nice To Have:**
-- Direct, hands-on experience developing production services in Golang. 
-- Experience in the mobility, ride-sharing, or logistics industry at scale. 
-- Deep familiarity with message queues (e.g., Kafka, RabbitMQ), event-driven architectures, and building resilient, asynchronous systems. 
-- Extensive experience with microservices architecture and container orchestration (Kubernetes) 
+#### Mid:
+
+ - 2 years of experience with software development in one or more programming languages, and with data structures/algorithms.
+
+ - 1 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
+
+#### Senior:
+
+ - 5 years of experience with software development in one or more programming languages, and with data structures, algorithms.
+
+ - 3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
+
+ - Excellent communication and teamwork skills.
+
+ - Knowledge of version control systems, such as Git.
+
+ - Proven expertise in software architecture and design.
+
+#### Plus:
+
+ - Experience with Mysql, Redis, Memcached, Elasticsearch.
