@@ -44,46 +44,35 @@ Alireza Arzehgar
 
 
 # Job Description
-# Digikala Senior Software Engineer
+## Software Engineer (Golang) | Finance
+Your Role on the Ride
 
-Digikala's software engineers develop the next-generation technologies that change how millions of users connect, explore, and interact in e-commerce.
+Snapp's Finance team is growing and focused on managing all financial flows across the platform — from user wallets and payment gateway integrations to debt management, transactions, tipping, and embedded financial capabilities across Snapp's products. As a Software Engineer (Golang), you'll design and maintain cloud-native financial services, ensure system reliability and accuracy at scale, and build robust, compliant features that power millions of monetary transactions daily. You'll work closely with cross-functional teams to deliver secure, high-impact financial solutions that drive Snapp's business growth.
 
-We're looking for engineers who bring fresh ideas from all areas, large-scale system design, networking and data storage, security, artificial intelligence and mobile; the list goes on and is growing every day. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward. 
+ 
+### What You’ll Drive Forward
+ - Implement clean, maintainable, and scalable code.
+ - Help maintain effective coding practices, including unit and integration tests, code reviews, and pair programming.
+ - Work with advanced infrastructure technologies to ensure optimal performance and reliability.
+ - Take ownership of assigned tasks and deliverables.
+ - Prioritize tasks effectively and manage time efficiently.
+ - Collaborate actively during design and architectural discussions.
+ - Communicate effectively with a positive and confident attitude, fostering collaboration and teamwork.
+ - Test the code thoroughly before handing it over.
+ - Actively participate in meetings and maintain communication with other team members.
 
-A Software Engineer is a skilled and experienced professional responsible fordesigning, developing, and maintainingsoftware applications and systems. This role involves collaborating with cross-functional teams to deliver high-quality software solutions, taking a leadership role in technical decision-making, and mentoring junior engineers. The Software Engineer plays a crucial role in the development lifecycle, contributing to the architecture, codebase, and ensuring the scalability and performance of software products.
+### What Powers Your Drive
+ - At least 3 years of software engineering industry experience.
+ - Strong knowledge of Golang.
+ - Hands-on experience with Redis, RabbitMQ, and NATS.
+ - Strong knowledge of PostgreSQL and MariaDB/MySQL — schema design, indexing, query optimization, and performance tuning;
+   PostgreSQL time-series data is a strong plus.
+ - Knowledge of High Availability (HA) and Disaster Recovery (DR) strategies.
+ - Experience handling high traffic loads and processing large volumes of data.
+ - Solid understanding of design principles.
+ - Familiarity with containers, Docker, and Kubernetes (K8s).
+ - Strong communication skills with a positive attitude.
 
-### Responsibilities
- - Write and test product or system development code
- - Participate in, or lead design reviews with peers and stakeholders to decide amongst available technologies.
- - Contribute to existing documentation or educational content and adapt content based on product/program updates and user feedback.
- - Triage product or system issues and debug/track/resolve by analyzing the sources of issues and the impact on hardware, network, or service operations and quality.
- - Review code developed by other developers and provide feedback to ensure best practices (e.g., style guidelines, checking code in, accuracy, testability, and efficiency).
- - Collaborate with cross-functional teams, including QA engineers, product managers, and operations, to ensure successful product development and deployment.
+Ready to Get on Board?
 
-### Job requirements
-
-#### Minimum qualifications:
-
- - Bachelor’s degree or equivalent practical experience.
-
-#### Mid:
-
- - 2 years of experience with software development in one or more programming languages, and with data structures/algorithms.
-
- - 1 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
-
-#### Senior:
-
- - 5 years of experience with software development in one or more programming languages, and with data structures, algorithms.
-
- - 3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
-
- - Excellent communication and teamwork skills.
-
- - Knowledge of version control systems, such as Git.
-
- - Proven expertise in software architecture and design.
-
-#### Plus:
-
- - Experience with Mysql, Redis, Memcached, Elasticsearch.
+Help us shape the future of ride-hailing and urban mobility. Submit your CV and let's build smarter cities together.
