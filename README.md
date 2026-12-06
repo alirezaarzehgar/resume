@@ -9,39 +9,45 @@ Date: 2026-02-22
 
 Dear HR Team,
 
-As a Software Engineer with 3+ years of experience, I have worked with distributed systems and cloud solutions.
+As a Software Engineer with over three years of experience, I have worked with distributed systems and cloud solutions.
 My fields of interest include software engineering, data systems, and distributed systems.
-I spent time reading Designing Data-Intensive Applications and Software Engineering at Google,
-and I'm currently reading Grokking System Design Interviews alongside my full-time job and university.
-I possess strong communication skills, and my leadership of the Mashhad Linux Users Group demonstrates my soft skills.
 
-My journey began at the age of 15 when I wrote my first C code and spent my youth exploring Linux.
-Four years ago, I started my first job as an Embedded Network Engineer at ZharfPooyan Toos when I was 17.
-At ZharfPooyan, I worked on routers and switches using C and Unix-related technologies.
-There, I automated performance testing of network appliances and designed a robust network lab.
 
-After my experience at ZharfPooyan, I became passionate about the Go programming language and began a new journey
-with Golang, Docker, and backend development. Whenever I designed a backend solution, I prioritized simplicity,
-correctness, cloud-friendliness, and scalability.
+I have strong communication skills, and my leadership of the Mashhad Linux Users Group demonstrates my soft skills.
 
-I started working at Arttizens crypto exchange as a Golang Developer.
-There, I learned cloud-related concepts and gained experience developing backend solutions.
-I have experience developing Go software and working with queue systems such as NATS, RabbitMQ, and Kafka.
+My journey began at the age of 15, when I wrote my first C program and spent my youth exploring Linux. Four years ago,
+at the age of 17, I started my first job as an Embedded Network Engineer at ZharfPooyan Toos. There, I worked on routers
+and switches using C and Unix-related technologies. I also automated performance testing for network appliances and designed
+a robust network lab.
 
-At that time, strengthening my academic foundations and core fundamentals in my field was my top priority,
-so I decided to dedicate two semesters to focused study in order to achieve excellent grades.
+After my experience at ZharfPooyan, I developed a strong interest in the Go programming language and began a new journey with Go,
+Docker, and backend development. Whenever I designed a backend solution, I prioritized simplicity, correctness, cloud-friendliness,
+and scalability.
 
-After one year, I began a new position at Part Financial Data Processing Company as a Software Engineer.
-My main challenges involved concurrency, crafting Go software, and optimizing PostgreSQL queries and databases.
-In this role, I was also responsible for all DevOps-related tasks, building the entire DevOps stack using Kubernetes.
-I handled operational challenges, particularly identifying and resolving system bottlenecks and addressing operational issues.
+I then joined Arttizens, a cryptocurrency exchange, as a Golang Developer. There, I learned about cloud technologies and gained
+experience developing backend solutions. I also gained experience developing Go software and working with messaging systems such as NATS,
+RabbitMQ, and Kafka.
 
-If my story has caught your interest, I invite you to hear more in an interview!
+At that time, strengthening my academic foundations and core knowledge in my field became my top priority.
+Therefore, I decided to dedicate two semesters to focused academic study and achieving excellent grades.
+
+After one year, I started a new position at Part Financial Data Processing Company as a Software Engineer.
+My main challenges involved concurrency, developing Go software, and optimizing PostgreSQL queries and databases.
+
+In this role, I have gained experience in several areas that directly align with your job description.
+My experience in the financial domain and working with time-series data in PostgreSQL are particularly relevant to this position.
+
+I am also responsible for DevOps-related tasks, including building and maintaining the entire DevOps stack using Kubernetes.
+I handle operational challenges, particularly identifying and resolving system bottlenecks and addressing production issues.
+
+I believe my experience and technical interests make me a good fit for this team and position.
+
+If my story has caught your interest, I would be happy to share more about my experience
+and discuss how I could contribute to your team in an interview.
 
 Sincerely,
 
 Alireza Arzehgar
-
 
 # Job Description
 ## Software Engineer (Golang) | Finance
@@ -66,7 +72,7 @@ Snapp's Finance team is growing and focused on managing all financial flows acro
  - Strong knowledge of Golang.
  - Hands-on experience with Redis, RabbitMQ, and NATS.
  - Strong knowledge of PostgreSQL and MariaDB/MySQL — schema design, indexing, query optimization, and performance tuning;
-   PostgreSQL time-series data is a strong plus.
+ - PostgreSQL time-series data is a strong plus.
  - Knowledge of High Availability (HA) and Disaster Recovery (DR) strategies.
  - Experience handling high traffic loads and processing large volumes of data.
  - Solid understanding of design principles.
